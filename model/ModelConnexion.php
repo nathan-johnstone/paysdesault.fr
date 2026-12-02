@@ -39,7 +39,7 @@ class ModelConnexion extends Model
 
             return $req->fetchAll(PDO::FETCH_ASSOC);
         } catch (EXCEPTION $error) {
-            die($error->getMessage()); //à supprimer en prod //à supprimer en prod
+            die($error->getMessage()); // à supprimer en prod
         }
     }
 
