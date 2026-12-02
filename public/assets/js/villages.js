@@ -10,9 +10,11 @@ async function villagesAPI() {
 
 // Loop through the villages data and create markers for each village
         data.villages.forEach(village => {
-            if (village.nom != "" || village.latitude != "" || village.longitude != "") {
+            if (village.nom != "" && village.latitude != "" && village.longitude != "") {
                 const marker = L.marker([village.latitude, village.longitude]).addTo(map);
-                marker.bindPopup('<a href="#">' + village.nom + '</a>', { closeButton: false, className: 'villagePopup' });
+                const popupContent = document.createElement('p');
+                popupContent.textContent = village.nom;
+                marker.bindPopup(popupContent, { closeButton: false, className: 'villagePopup' });
             };
         });
 
@@ -20,6 +22,9 @@ async function villagesAPI() {
         console.error(error);
     };
 };
+
+// Call the villagesAPI function to fetch and display the markers
+villagesAPI()
 
 // Initialize the map & set the view and zoom level
 const map = L.map('carteVillages').setView([42.77436, 2.04929], 11);
@@ -47,6 +52,3 @@ const polygon = L.polygon([
     [42.880493, 2.011185],
     [42.850799, 1.877975]
 ]).addTo(map);
-
-// Call the villagesAPI function to fetch and display the map and markers
-villagesAPI()
