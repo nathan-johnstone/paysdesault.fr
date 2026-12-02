@@ -51,7 +51,7 @@ class ViewHeader
 
         <body>
             <header>
-                <a href="<?= $_ENV['accueil'] ?>"><img alt="Logo du site" src="/assets/media/logo/PdsLogoVert.png"></a>
+                <a href="<?= $_ENV['accueil'] ?>"><img alt="Logo du site" src="/assets/media/logo/PdsLogoVert.webp"></a>
                 <menu aria-label="navigation principale">
                     <li aria-label="Accueil">
                         <a href="<?= $_ENV['accueil'] ?>"><span aria-hidden="true" class="ms-24 ms-fill-hover">cottage</span>

@@ -26,7 +26,7 @@ class ViewAccueil extends View
     {
         ob_start();
 ?>
-        <img class="cover" alt="paysage" height="400" src="./assets/media/img/belvis-la-soula-de-picaussel.png">
+        <img class="cover" alt="paysage" height="400" src="./assets/media/img/belvis-la-soula-de-picaussel.webp">
 
         <main>
 
@@ -38,7 +38,7 @@ class ViewAccueil extends View
 
         </main>
 
-        <img class="cover" alt="paysage" height="200" src="./assets/media/img/mazuby.jpg">
+        <img class="cover" alt="paysage" height="200" src="./assets/media/img/mazuby.webp">
 
         <section id="prochainsEvents">
 
@@ -51,8 +51,8 @@ class ViewAccueil extends View
                 <article class="eventCard">
                     <picture>
                         <source id="s1" srcset="<?= $row['image'] ?>">
-                        <source srcset="./assets/media/placeholder-400x300.png">
-                        <img alt="" src="./assets/media/placeholder-400x300.png">
+                        <source srcset="./assets/media/placeholder-400x300.webp">
+                        <img alt="" src="./assets/media/placeholder-400x300.webp">
                     </picture>
                     <div class="date">
                         <p><?= $this->jour($row['start_date']) ?></p>
