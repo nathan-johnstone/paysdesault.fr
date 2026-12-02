@@ -98,7 +98,7 @@ class ModelEvent extends Model
             $req->execute();
             return $req->fetchAll(PDO::FETCH_ASSOC);
         } catch (EXCEPTION $error) {
-            die($error->getMessage());
+            die($error->getMessage()); //à supprimer en prod
         }
     }
 
@@ -109,7 +109,7 @@ class ModelEvent extends Model
             $req->execute();
             return $req->fetchAll(PDO::FETCH_ASSOC);
         } catch (EXCEPTION $error) {
-            die($error->getMessage());
+            die($error->getMessage()); //à supprimer en prod
         }
     }
 
@@ -120,7 +120,7 @@ class ModelEvent extends Model
             $req->execute();
             return $req->fetchAll(PDO::FETCH_ASSOC);
         } catch (EXCEPTION $error) {
-            die($error->getMessage());
+            die($error->getMessage()); //à supprimer en prod
         }
     }
 
@@ -131,7 +131,7 @@ class ModelEvent extends Model
             $req->execute();
             return $req->fetchAll(PDO::FETCH_ASSOC);
         } catch (EXCEPTION $error) {
-            die($error->getMessage());
+            die($error->getMessage()); //à supprimer en prod
         }
     }
 
@@ -153,7 +153,7 @@ class ModelEvent extends Model
 
             $req->execute();
         } catch (EXCEPTION $error) {
-            die($error->getMessage());
+            die($error->getMessage()); //à supprimer en prod
         }
     }
 }
