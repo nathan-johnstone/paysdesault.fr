@@ -27,7 +27,7 @@ CREATE TABLE IF NOT EXISTS category(
     `image` VARCHAR(255)
 )ENGINE=innoDB;
 
-INSERT INTO category(`name`, icon, `image`) VALUES ('Formation', 'school', './assets/media/img/formation.png'), ('Fête locale', 'celebration', './assets/media/img/fete.png');
+INSERT INTO category(`name`, icon, `image`) VALUES ('Formation', 'school', './assets/media/img/formation.webp'), ('Fête locale', 'celebration', './assets/media/img/fete.webp');
 
 CREATE TABLE IF NOT EXISTS `event`(
 	id INT PRIMARY KEY AUTO_INCREMENT,

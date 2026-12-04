@@ -34,7 +34,7 @@ class ViewAccueil extends View
 
             <p>Le Pays de Sault (aussi appelé le Plateau de Sault) est une région naturelle et un territoire historique situé dans le département de l’Aude dans le sud de la France. La région est connue aujourd’hui pour ses randonnées, ses châteaux et églises, et pour sa foire d’élevage départementale.</p>
 
-            <a class="btnPrincipal" href="<?= $_ENV['histoire'] ?>">Découvrez l'histoire du Pays de Sault<span class="ms-24">chevron_right</span></a>
+            <a class="btnPrincipal" href="<?= $_ENV['histoire'] ?>">Découvrez l'histoire du Pays de Sault<span class="ms-24" aria-hidden="true">chevron_right</span></a>
 
         </main>
 
@@ -69,7 +69,7 @@ class ViewAccueil extends View
             }
             ?>
 
-            <a class="btnPrincipal" href="<?= $_ENV['agenda'] ?>">Voir tous les événements<span class="ms-24">chevron_right</span></a>
+            <a class="btnPrincipal" href="<?= $_ENV['agenda'] ?>">Voir tous les événements<span class="ms-24" aria-hidden="true">chevron_right</span></a>
 
         </section>
 
