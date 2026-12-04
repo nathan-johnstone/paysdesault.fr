@@ -1,3 +1,4 @@
+// API call to get the list of villages from the JSON file
 async function villagesAPI() {
     try {
         const rawData = await fetch('./assets/listeVillages.json');
@@ -7,11 +8,13 @@ async function villagesAPI() {
         }
         const data = await rawData.json();
 
-        // Village markers
+// Loop through the villages data and create markers for each village
         data.villages.forEach(village => {
-            if (village.nom != "" || village.latitude != "" || village.longitude != "") {
+            if (village.nom != "" && village.latitude != "" && village.longitude != "") {
                 const marker = L.marker([village.latitude, village.longitude]).addTo(map);
-                marker.bindPopup('<a href="#">' + village.nom + '</a>', { closeButton: false, className: 'villagePopup' });
+                const popupContent = document.createElement('p');
+                popupContent.textContent = village.nom;
+                marker.bindPopup(popupContent, { closeButton: false, className: 'villagePopup' });
             };
         });
 
@@ -20,15 +23,17 @@ async function villagesAPI() {
     };
 };
 
-const map = L.map('carteVillages').setView([42.77436, 2.04929], 11);
+// Call the villagesAPI function to fetch and display the markers
+villagesAPI()
 
+// Initialize the map & set the view and zoom level
+const map = L.map('carteVillages').setView([42.77436, 2.04929], 11);
 L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
     maxZoom: 19,
     attribution: '&copy; <a href="http://www.openstreetmap.org/copyright">OpenStreetMap</a>'
 }).addTo(map);
 
-villagesAPI()
-
+// Draw a polygon on the map using the specified coordinates
 const polygon = L.polygon([
     [42.802958, 1.818924],
     [42.753567, 1.869049],

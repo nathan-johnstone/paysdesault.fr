@@ -39,7 +39,7 @@ class ModelConnexion extends Model
 
             return $req->fetchAll(PDO::FETCH_ASSOC);
         } catch (EXCEPTION $error) {
-            die($error->getMessage());
+            die($error->getMessage()); // à supprimer en prod
         }
     }
 
@@ -55,7 +55,7 @@ class ModelConnexion extends Model
             return $req->fetch(PDO::FETCH_ASSOC); //fetch => [id : 1, pseudo : "root", ...] : directement le tableau associatif
 
         } catch (EXCEPTION $error) {
-            die($error->getMessage());
+            die($error->getMessage()); //à supprimer en prod
         }
     }
 
@@ -69,7 +69,7 @@ class ModelConnexion extends Model
 
             $req->execute();
         } catch (EXCEPTION $error) {
-            die($error->getMessage());
+            die($error->getMessage()); //à supprimer en prod
         }
     }
 }

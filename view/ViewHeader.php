@@ -35,6 +35,7 @@ class ViewHeader
             <title><?= $this->title ?> - Pays de Sault en Pyrénées Audoises</title>
             <link rel="apple-touch-icon" href="/assets/media/apple-touch-icon.png">
             <link rel="icon" href="/assets/media/favicon.ico">
+            <link rel="preload" href="/assets/fonts/materialSymbolsRounded.ttf" as="font" type="font/ttf" crossorigin="anonymous" />
             <?php if ($this->links) {
                 echo $this->links;
             } ?>
@@ -50,7 +51,7 @@ class ViewHeader
 
         <body>
             <header>
-                <a href="<?= $_ENV['accueil'] ?>"><img alt="Logo du site" src="/assets/media/logo/PdsLogoVert.png"></a>
+                <a href="<?= $_ENV['accueil'] ?>"><img alt="Logo du site" src="/assets/media/logo/PdsLogoVert.webp"></a>
                 <menu aria-label="navigation principale">
                     <li aria-label="Accueil">
                         <a href="<?= $_ENV['accueil'] ?>"><span aria-hidden="true" class="ms-24 ms-fill-hover">cottage</span>
