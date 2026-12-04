@@ -85,6 +85,7 @@ switch ($path) {
         header('location:'.$_ENV['accueil']);
         exit;
     default:
+        header('HTTP/1.0 404 Not Found', true, 404);
         $controller = new Controller\Controller(new Model\Model, new View\View404("404"));
         $controller->render();
         break;
